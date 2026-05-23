@@ -11,14 +11,12 @@
 [Ссылка на борд](https://colab.research.google.com/drive/18RUZdrH_Gu3_PK2JTF7SIjJl-LG374Dw?usp=sharing)
 
 ### Objective
-Краткое описание задачи и целей работы.
+Классификация твитов по тональности
 
-### Implementation
-
-
-### Conclusion
 
 ```python
 
 def hello_world():
     print("Lab 7 completed")
+
+```
